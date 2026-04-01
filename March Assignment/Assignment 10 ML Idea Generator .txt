@@ -1,0 +1,47 @@
+Introduction
+Machine Learning (ML) is a technology that enables systems to learn patterns from data and make predictions or decisions without explicit programming. It is widely applied across various domains to solve real-world problems efficiently.
+
+1. College Domain – Student Performance Prediction
+Problem Explanation
+Student performance is influenced by factors such as study habits, attendance, and assignment completion. Machine learning can analyze these factors to predict academic outcomes.
+Input → Output
+Input: Study hours, attendance, assignment scores, sleep patterns
+Output: Predicted marks or grade
+
+2. Healthcare Domain – Disease Risk Prediction
+Problem Explanation
+Machine learning can assist in the early detection of diseases by analyzing patient health data. This enables timely intervention and better healthcare outcomes.
+Input → Output
+Input: Age, weight, blood pressure, sugar levels, lifestyle habits
+Output: Risk level (Low / Medium / High)
+
+3. Shopping Domain – Product Recommendation System
+Problem Explanation
+E-commerce platforms use machine learning to recommend products based on user preferences and behavior, enhancing user experience and increasing sales.
+Input → Output
+Input: Purchase history, browsing behavior, product ratings
+Output: List of recommended products
+
+4. College Domain – Attendance Prediction
+Problem Explanation
+Machine learning can predict whether a student is likely to attend a class based on past attendance patterns and schedules.
+Input → Output
+Input: Previous attendance records, timetable, exam schedule
+Output: Yes / No (Will attend or not)
+
+5. Healthcare Domain – Appointment No-Show Prediction
+Problem Explanation
+Hospitals often face challenges with patients missing appointments. Machine learning can help predict such cases and improve scheduling efficiency.
+Input → Output
+Input: Appointment details, patient history, age, past attendance
+Output: Show / No-show
+
+6. Shopping Domain – Price Prediction
+Problem Explanation
+Machine learning models can estimate product prices based on features, demand, and market trends.
+Input → Output
+Input: Brand, category, product features, ratings, demand
+Output: Predicted price
+
+Conclusion
+Machine learning plays an important role in solving real-world problems across multiple domains. By clearly defining inputs and outputs, ML systems can generate meaningful predictions and improve decision-making, efficiency, and overall performance.
