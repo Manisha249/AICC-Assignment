@@ -1,0 +1,29 @@
+Uses of Face/Object Detection
+1. Face Unlock in Smartphones -
+   Detects and verifies the user’s face for secure access.
+2. Attendance System - 
+   Automatically marks attendance using face recognition, reducing manual work and proxy attendance.
+3. Security Surveillance - 
+   Detects suspicious people or objects in places like airports, malls, and public areas.
+4. Self-Driving Cars - 
+   Detects pedestrians, vehicles, and traffic signals to ensure safe navigation.
+5. Medical Applications - 
+   Detects tumors or abnormalities in medical scans and assists doctors in diagnosis.
+
+Designed Solution: 
+Smart Face-Based Attendance System
+-> Problem:Manual attendance is time-consuming and unreliable.
+-> Solution:Use face detection to automate attendance.
+-> Working:
+  1. Camera captures image or video.
+  2. Faces are detected using OpenCV.
+  3. Faces are compared with a stored database.
+  4. Attendance is marked automatically.
+-> Advantages:
+  1. Saves time.
+  2. Accurate and reliable.
+  3. Reduces human effort.
+-> Future Scope:
+  1. Cloud storage integration.
+  2. Mobile app support.
+  3. Real-time alerts.
